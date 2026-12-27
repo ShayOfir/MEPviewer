@@ -3,12 +3,35 @@ A MATLAB app for inspecting motor-evoked potentials (MEPs)
 
 This repository contains a MATLAB app for inspecting MEPs and extracting their features from EMG recordings exported from LabChart.
 
-A full description of the app and demo data is planned.
+## Try it with the demo recording
+
+`demo/results/demo01/demo01_left_hand.mat` is a synthetic recording. Its signals are computed by `demo/make_demo_data.m`, and none of them come from a participant. It has the same structure as a LabChart export and holds 20 trials in 2 blocks:
+
+- The left-hand channel (`FDI_left`) contains an MEP in every trial except 3 and 7. The second block has larger MEPs than the first.
+- Trial 15 has muscle activity before stimulation, so you can try moving its baseline window.
+
+To open it in the app, start MATLAB in the repository folder and run:
+
+```matlab
+addpath(pwd)
+cd demo
+MEP_viewer2
+```
+
+The app reads recordings from the `results` folder inside the current folder, arranged as `results/<participant>/<recording>.mat`. It saves your manual settings as CSV files next to the recording.
+
+To check the calculation without the app, run `check_demo`. It analyses every trial with the default settings and compares the results with `demo/expected_output.csv`. The code gives an onset for every trial, including those without an MEP, so inspect each trial before using its values.
+
+The code uses functions from the Signal Processing, Image Processing, and Statistics and Machine Learning Toolboxes.
 
 ## Authors
 
 - Jason Friedman wrote the app.
 - Shay Ofir-Geva revised it, following comments by Orit Wonderman Bar Sela.
+
+## Data
+
+The de-identified data underlying the paper's results are available on Zenodo: https://doi.org/10.5281/zenodo.25697779
 
 ## Third-party code and methods
 
