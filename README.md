@@ -29,6 +29,10 @@ The code uses functions from the Signal Processing, Image Processing, and Statis
 - Jason Friedman wrote the app.
 - Shay Ofir-Geva revised it, following comments by Orit Wonderman Bar Sela.
 
+## Data
+
+The de-identified data underlying the paper's results are available on Zenodo: https://doi.org/10.5281/zenodo.25697779
+
 ## Third-party code and methods
 
 - MEP offset detection is adapted from the TMS Analysis Toolbox: Cunningham D, Zhang B, Cahn A. Transcranial Magnetic Stimulation (TMS) Analysis Toolbox: A user friendly open source software for basic and advanced analysis and data sharing of TMS related outcomes. Brain Stimul. 2021;14(6):1641–1642. https://doi.org/10.1016/j.brs.2021.10.171
